@@ -1,0 +1,142 @@
+/* Reset básico */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+    text-align: center;
+    padding: 20px 40px;
+    background: #1f3c88;
+    color: white;
+    
+}
+/* Corpo do site */
+body {
+    font-family: Arial, sans-serif;
+   background: linear-gradient(135deg, #eef2ff, #f8f9ff);
+    color: #000;
+    line-height: 1.6;
+}
+
+/* Topo do site */
+.topo {
+    background: #1f3c88;
+    color: white;
+    text-align: center;
+    padding: 40px 30px;
+}
+
+.topo h1 {
+    font-size: px;
+}
+
+.topo p {
+    font-size: 16px;
+    opacity: 0.8;
+}
+
+/* Container principal */
+.container {
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* Cards informativos */
+.card-info {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    margin-top: 20px;
+}
+
+/* Títulos */
+h2 {
+    color: #1f3c88;
+    border-left: 6px solid #1f3c88;
+    padding-left: 12px;
+    margin: 25px 0 15px;
+    background: linear-gradient(to right, #eef2ff, transparent);
+}
+
+.topo-propostas {
+  display: flex;
+  justify-content: space-between; 
+  align-items: center;
+}
+
+.instrucao {
+  text-align: left;
+}
+
+
+
+
+/* Parágrafos */
+.card-info p {
+    font-size: 18px;
+    color: #000 !important;
+}
+
+.card-contaneir {  
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    padding: 40px;
+}
+
+/* Card links */
+.card-small {
+      background: white;
+    padding: 20px;
+    border-radius: 20px;
+    text-decoration: none;
+    color: #1f3c88;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.06);
+    transition: 0.3s ease;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    min-height: 170px;
+}
+
+.card-small h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.card-small p {
+    font-size: 14px;
+    color: #555;
+    font-weight: 300;
+}
+
+.card-small:hover {
+    transform: translateY(-8px);
+     box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+}
+.card-small-link {
+    display: inline-block;
+    width: 159px;        /* controla o tamanho */
+    padding: 10px;
+    background: white;
+    color: #1d2026;
+    text-decoration: none;
+    border-radius: 10px;
+    font-size: 13px;
+    box-shadow: 0 5px 1px rgba(0,0,0,0.08);
+    transition: 0.3s ease;
+    text-align: center;
+}
+
+.card-small-link:hover {
+    transform: scale(1.05);
+}
